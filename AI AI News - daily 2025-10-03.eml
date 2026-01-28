@@ -1,0 +1,300 @@
+Delivered-To: miloslav.homer@gmail.com
+Received: by 2002:ad5:5705:0:b0:374:9d74:e79b with SMTP id zw5csp4495630imc;
+        Fri, 3 Oct 2025 01:32:22 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IHvzUb03P+2kiApsjI92wGeeoSQUSvuFCCTopoHUnv3UlVXMuBFl/EXh/FILvha4kW9GsAE
+X-Received: by 2002:a05:6000:4211:b0:402:d5e6:2283 with SMTP id ffacd0b85a97d-4256714c852mr1405704f8f.20.1759480341964;
+        Fri, 03 Oct 2025 01:32:21 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1759480341; cv=none;
+        d=google.com; s=arc-20240605;
+        b=hibQpuugiM9oQjAzATpfUyAFy+jVQY4IlfVcdFwC1142lwu2UrNhOJ+tOrzvCRQj9y
+         58y7sux9i4o4GC2ezj1hFRTviDKoOpt5t4TTYHBDd6FG+AQ6nXr9WHmSx/GxC1UEBZ0D
+         7Uem93pa9TpAZOYInPmvt4Nz/puQOJNBaPtneLeTjBbAVUqvea0cxOQ//5+u1Q5eXdII
+         R6iKYfLuN1sO4lDau+Q1R3oanRPWkHGnAgM+NithPqUQKI0J23VRtX0rli7H/eXl/5ps
+         D17IvgZDvmOd2D58J7RmAfo3KO1cyAtOuMO2qzOUWke3cHe0kViEs2EgpYTCbEPLlVoV
+         wgTg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:feedback-id:list-unsubscribe-post:list-unsubscribe
+         :date:subject:to:from:message-id:dkim-signature:dkim-signature;
+        bh=IjNa/Xcmkr/LUl73PYK7utCfGXMCOjRNGxOKlitYa68=;
+        fh=2PVmOyCnjgR93tLMQOds9TmLIOF8GAtmCAjL5aX0CYc=;
+        b=W01VnHAFDHbUqooNLm4mKErRCrK7hy71HF1RX35MDsHKOo741uWcepXucg0p0gOrHY
+         AKp3kpuRolysn1jNfXMkQ8oEit95br1Ok3orvGg1FIm8gffGIUuHYbWfHDNGSx0BazuK
+         DVpS9Z9FjK4/NnQNs3Nhx73hbcodrAlvvkK5Rxz9Mncijo+gm6Zgl9V8c+YcQ4lzDFZ4
+         gfeD0pdxlrGbOWleP+b14J5kyqAevv3PAtEJmYu16sCLIVCQW8oOlryOUlZby8GRKtKc
+         o/xtZALA5sR9qKTQJPrgqx+rcztWrbKQqJGPEaKd52Ni2vR6oWaG4nlI7MmscYXBLCku
+         z1nQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@miloslavhomer.cz header.s=mailjet header.b="mtY+06E/";
+       dkim=pass header.i=@bnc3.mailjet.com header.s=mailjet2 header.b=AePPqOqv;
+       spf=pass (google.com: domain of 113e4160.baaab6bnxd8aaaaaaaaaara5udaaaycubxeaaaaaacadzqbo34ov@a2530661.bnc3.mailjet.com designates 185.250.237.25 as permitted sender) smtp.mailfrom=113e4160.BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oV@a2530661.bnc3.mailjet.com
+Return-Path: <113e4160.BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oV@a2530661.bnc3.mailjet.com>
+Received: from o25.p38.mailjet.com (o25.p38.mailjet.com. [185.250.237.25])
+        by mx.google.com with UTF8SMTPS id ffacd0b85a97d-4255d906aa6si2222645f8f.807.2025.10.03.01.32.21
+        for <miloslav.homer@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 03 Oct 2025 01:32:21 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 113e4160.baaab6bnxd8aaaaaaaaaara5udaaaycubxeaaaaaacadzqbo34ov@a2530661.bnc3.mailjet.com designates 185.250.237.25 as permitted sender) client-ip=185.250.237.25;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@miloslavhomer.cz header.s=mailjet header.b="mtY+06E/";
+       dkim=pass header.i=@bnc3.mailjet.com header.s=mailjet2 header.b=AePPqOqv;
+       spf=pass (google.com: domain of 113e4160.baaab6bnxd8aaaaaaaaaara5udaaaycubxeaaaaaacadzqbo34ov@a2530661.bnc3.mailjet.com designates 185.250.237.25 as permitted sender) smtp.mailfrom=113e4160.BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oV@a2530661.bnc3.mailjet.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; q=dns/txt;
+  d=miloslavhomer.cz; i=news@miloslavhomer.cz; s=mailjet; x=1759487541;
+  h=message-id:from:from:to:to:subject:subject:date:date:list-unsubscribe:list-unsubscribe-post:
+  feedback-id:x-csa-complaints:x-mj-mid:x-report-abuse-to:mime-version:
+  content-type;
+  bh=IjNa/Xcmkr/LUl73PYK7utCfGXMCOjRNGxOKlitYa68=;
+  b=mtY+06E/yYXfl+VcWygAEm3Ac5tsVqERdSJ669JzqywgRJTVC1X+A0BBw
+ netPFo2PYN6+aPLQfVlV8OMrUa8/q/u3i320j5NzNHo8IjB06M6kmLATwII1
+ h86jantkeQWW6v7GtksJOglhkN4ODMal+Zx6Rgpd97LVLh5uzO54uY=
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; q=dns/txt;
+  d=bnc3.mailjet.com; s=mailjet2; x=1759487541;
+  h=message-id:from:from:to:to:subject:subject:date:date:list-unsubscribe:list-unsubscribe-post:
+  feedback-id:x-csa-complaints:x-mj-mid:x-report-abuse-to:mime-version:
+  content-type;
+  bh=IjNa/Xcmkr/LUl73PYK7utCfGXMCOjRNGxOKlitYa68=;
+  b=AePPqOqvhclRRj3FLTwEWWqFaN9jwTgRtMt0jPgOJS4VKQpt5wFo6EoPQ
+ 1patiPfu16VGrUP2XZz1mQG50Rutd237/Zx9eGhb4BjE/NaFPRkfT2e/ONcO
+ eF8yTJe3LNp+csvD4h1tBpYPvu+ICEMsT1OYsbESob6yohoMcw+zXc=
+Return-Path:
+	<113e4160.BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oV@a2530661.bnc3.mailjet.com>
+Message-Id: <113e4160.BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oV@mailjet.com>
+From: AI AI News <news@miloslavhomer.cz>
+To: Miloslav Homer <miloslav.homer@gmail.com>
+Subject: AI AI News - daily 2025-10-03
+Date: Fri, 3 Oct 2025 08:32:21 +0000
+List-Unsubscribe:
+	<mailto:unsub-113e4160.ssjro.vps6hh9q9508@bnc3.mailjet.com>,
+	<https://ssjro.mjt.lu/unsub2?m=BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE&b=113e4160&e=887b64fc&x=p3X7FWN5GI9I-iRhxqXyGM4Yo4iWx63_veXlemIwHQk>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-Id: 42.2530661.2354769:MJ
+X-CSA-Complaints: csa-complaints@eco.de
+X-MJ-Mid:
+	BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE
+X-REPORT-ABUSE-TO: Message sent by Mailjet please report to
+	abuse@mailjet.com with a copy of the message
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=-rYZhXRBzLF8mBwPI+x0J"
+
+--=-rYZhXRBzLF8mBwPI+x0J
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+# **AI AI News =E2=80=93 Daily Issue**
+**2025-10-03**
+
+Welcome to *AI AI News*, your daily digest of the most impactful AI develop=
+ments. Today, we cover OpenAI=E2=80=99s revenue surge, IBM=E2=80=99s hybrid=
+ LLM breakthrough, and the ethical dilemmas of AI in relationships and pare=
+nting. Plus, a deep dive into why a robotics pioneer warns against today=E2=
+=80=99s humanoid bots.
+
+---
+
+## **=F0=9F=92=BC Business**
+1. **OpenAI=E2=80=99s revenue climbs 16% to $4.3B in H1 2025** ([Tech in As=
+ia](https://www.techinasia.com/news/openais-revenue-rises-16-to-4-3b-in-h1-=
+2025)) =E2=80=93 Growth driven by AI services, but profitability concerns l=
+inger.
+2. **Wrtn scales to 6.5M users in Korea with GPT-5** ([OpenAI](https://open=
+ai.com/index/wrtn)) =E2=80=93 The "Lifestyle AI" app expands across East As=
+ia, blending productivity, creativity, and learning.
+3. **OpenAI partners with Japan=E2=80=99s Digital Agency** ([OpenAI](https:=
+//openai.com/global-affairs/strategic-collaboration-with-japan-digital-agen=
+cy)) =E2=80=93 Collaboration aims to advance AI in public services and glob=
+al governance.
+
+## **=E2=9A=96=EF=B8=8F Regulatory**
+1. **Meta blocks opt-out for AI-based ad targeting** ([Ars Technica](https:=
+//arstechnica.com/tech-policy/2025/10/meta-wont-allow-users-to-opt-out-of-t=
+argeted-ads-based-on-ai-chats/)) =E2=80=93 Starting December 16, user inter=
+actions with Meta AI will personalize ads=E2=80=94no opt-out allowed (excep=
+t in the EU).
+2. **AI copyright battles heat up** ([The Guardian Podcast](https://www.the=
+guardian.com/australia-news/audio/2025/oct/03/newsroom-edition-the-battle-t=
+o-regulate-ai-full-story-podcast)) =E2=80=93 Tech giants push to exempt AI =
+training from copyright laws, threatening creatives and journalists.
+
+## **=F0=9F=94=A7 Technical**
+1. **IBM launches Granite 4 with hybrid Mamba-transformer architecture** ([=
+VentureBeat](https://venturebeat.com/ai/western-qwen-ibm-wows-with-granite-=
+4-llm-launch-and-hybrid-mamba-transformer)) =E2=80=93 Combines efficiency o=
+f Mamba with transformer strengths for scalable AI applications.
+2. **Google=E2=80=99s Nano Banana tips for image editing** ([Google Blog](h=
+ttps://blog.google/products/gemini/nano-banana-tips/)) =E2=80=93 Four ways =
+to leverage the multimodal model for consistent, pixel-perfect edits and cr=
+eative apps.
+3. **Dots.OCR optimized for Apple devices** ([Hugging Face](https://hugging=
+face.co/blog/dots-ocr-ne)) =E2=80=93 State-of-the-art OCR model converted t=
+o Core ML, running 12x more efficiently on Apple=E2=80=99s Neural Engine.
+
+## **=F0=9F=94=AC Research**
+1. **Yann LeCun on self-supervised learning & world models** ([YouTube](htt=
+ps://www.youtube.com/watch?v=3DyUmDRxV0krg)) =E2=80=93 JEPA framework enabl=
+es AI to predict future states, moving toward autonomous reasoning.
+2. **AI helps identify Nazi soldier in Holocaust photo** ([The Guardian](ht=
+tps://www.theguardian.com/world/2025/oct/02/historian-uses-ai-to-help-ident=
+ify-nazi-in-notorious-holocaust-image)) =E2=80=93 Historian J=C3=BCrgen Mat=
+th=C3=A4us uses AI + human research to uncover perpetrator in *The Last Jew=
+ in Vinnitsa*.
+
+## **=F0=9F=8C=8D Society**
+1. **Gen Z turns to AI for dating advice** ([BBC](https://www.bbc.com/news/=
+articles/c0kn4e377e2o)) =E2=80=93 Nearly half of Gen Z Americans use ChatGP=
+T for breakups and relationship analysis, but psychologists warn of emotion=
+al risks.
+2. **Parents use AI for kids=E2=80=99 creativity=E2=80=94with caution** ([T=
+he Guardian](https://www.theguardian.com/technology/ng-interactive/2025/oct=
+/02/ai-children-parenting-creativity)) =E2=80=93 AI tools spark imagination=
+ but raise concerns about emotional attachment and ethical design for child=
+ren.
+3. **iRobot founder: Stay 10 feet from walking robots** ([Ars Technica](htt=
+ps://arstechnica.com/ai/2025/10/why-irobots-founder-wont-go-within-10-feet-=
+of-todays-walking-robots/)) =E2=80=93 Rodney Brooks warns current humanoid =
+bots are unsafe due to kinetic energy risks and lack of touch sensitivity.
+
+---
+### **=F0=9F=92=A1 Outtro: The Human-AI Trust Gap**
+From dating advice to parenting, AI is weaving into our most personal decis=
+ions=E2=80=94but today=E2=80=99s stories reveal a tension. While tools like=
+ ChatGPT offer convenience, experts warn of emotional detachment (BBC) and =
+developmental risks for kids (The Guardian). Even in robotics, safety conce=
+rns (Ars Technica) and ethical dilemmas persist. The question isn=E2=80=99t=
+ just *can* AI help=E2=80=94it=E2=80=99s *should* it, and at what cost? As =
+Imogen Heap puts it, maybe AI is the "next stage of evolution"=E2=80=94but =
+only if we navigate its pitfalls with care. ([The Guardian](https://www.the=
+guardian.com/culture/2025/oct/02/imogen-heap-were-making-a-horrendous-job-o=
+f-existing-maybe-ai-is-the-next-stage-of-evolution))=
+
+--=-rYZhXRBzLF8mBwPI+x0J
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<h1><strong>AI AI News =E2=80=93 Daily Issue</strong></h1>
+<p><strong>2025-10-03</strong></p>
+<p>Welcome to <em>AI AI News</em>, your daily digest of the most impactful =
+AI developments. Today, we cover OpenAI=E2=80=99s revenue surge, IBM=E2=80=
+=99s hybrid LLM breakthrough, and the ethical dilemmas of AI in relationshi=
+ps and parenting. Plus, a deep dive into why a robotics pioneer warns again=
+st today=E2=80=99s humanoid bots.</p>
+<hr />
+<h2><strong>=F0=9F=92=BC Business</strong></h2>
+<ol>
+<li><strong>OpenAI=E2=80=99s revenue climbs 16% to $4.3B in H1 2025</strong=
+> (<a href=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEA=
+AAAAACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/1/2GdTioU5ZnjN6skyKWv-vA/aHR0cH=
+M6Ly93d3cudGVjaGluYXNpYS5jb20vbmV3cy9vcGVuYWlzLXJldmVudWUtcmlzZXMtMTYtdG8tN=
+C0zYi1pbi1oMS0yMDI1">Tech in Asia</a>) =E2=80=93 Growth driven by AI servic=
+es, but profitability concerns linger.</li>
+<li><strong>Wrtn scales to 6.5M users in Korea with GPT-5</strong> (<a href=
+=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQ=
+Bo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/2/ZeTS-ZGzXbO5976J93dTDg/aHR0cHM6Ly9vcGVu=
+YWkuY29tL2luZGV4L3dydG4">OpenAI</a>) =E2=80=93 The "Lifestyle AI" app expan=
+ds across East Asia, blending productivity, creativity, and learning.</li>
+<li><strong>OpenAI partners with Japan=E2=80=99s Digital Agency</strong> (<=
+a href=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAA=
+ACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/3/i2r4TJms3Yet22mCc_tPug/aHR0cHM6Ly=
+9vcGVuYWkuY29tL2dsb2JhbC1hZmZhaXJzL3N0cmF0ZWdpYy1jb2xsYWJvcmF0aW9uLXdpdGgta=
+mFwYW4tZGlnaXRhbC1hZ2VuY3k">OpenAI</a>) =E2=80=93 Collaboration aims to adv=
+ance AI in public services and global governance.</li>
+</ol>
+<h2><strong>=E2=9A=96=EF=B8=8F Regulatory</strong></h2>
+<ol>
+<li><strong>Meta blocks opt-out for AI-based ad targeting</strong> (<a href=
+=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQ=
+Bo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/4/axC2z_o4RjcEbLBVVKFODA/aHR0cHM6Ly9hcnN0=
+ZWNobmljYS5jb20vdGVjaC1wb2xpY3kvMjAyNS8xMC9tZXRhLXdvbnQtYWxsb3ctdXNlcnMtdG8=
+tb3B0LW91dC1vZi10YXJnZXRlZC1hZHMtYmFzZWQtb24tYWktY2hhdHMv">Ars Technica</a>=
+) =E2=80=93 Starting December 16, user interactions with Meta AI will perso=
+nalize ads=E2=80=94no opt-out allowed (except in the EU).</li>
+<li><strong>AI copyright battles heat up</strong> (<a href=3D"https://ssjro=
+.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oVT-QO5W1lQoK=
+JpGYbzX0tEwAj7lE/5/yhhPq71wFM7L0bz002iAYg/aHR0cHM6Ly93d3cudGhlZ3VhcmRpYW4uY=
+29tL2F1c3RyYWxpYS1uZXdzL2F1ZGlvLzIwMjUvb2N0LzAzL25ld3Nyb29tLWVkaXRpb24tdGhl=
+LWJhdHRsZS10by1yZWd1bGF0ZS1haS1mdWxsLXN0b3J5LXBvZGNhc3Q">The Guardian Podca=
+st</a>) =E2=80=93 Tech giants push to exempt AI training from copyright law=
+s, threatening creatives and journalists.</li>
+</ol>
+<h2><strong>=F0=9F=94=A7 Technical</strong></h2>
+<ol>
+<li><strong>IBM launches Granite 4 with hybrid Mamba-transformer architectu=
+re</strong> (<a href=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UD=
+AAAYCuBxEAAAAAACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/6/SgLaUuK6HxghYMOfSyk=
+1iQ/aHR0cHM6Ly92ZW50dXJlYmVhdC5jb20vYWkvd2VzdGVybi1xd2VuLWlibS13b3dzLXdpdGg=
+tZ3Jhbml0ZS00LWxsbS1sYXVuY2gtYW5kLWh5YnJpZC1tYW1iYS10cmFuc2Zvcm1lcg">Ventur=
+eBeat</a>) =E2=80=93 Combines efficiency of Mamba with transformer strength=
+s for scalable AI applications.</li>
+<li><strong>Google=E2=80=99s Nano Banana tips for image editing</strong> (<=
+a href=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAA=
+ACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/7/RxH6PZ2EDZKPKZSZigjRQw/aHR0cHM6Ly=
+9ibG9nLmdvb2dsZS9wcm9kdWN0cy9nZW1pbmkvbmFuby1iYW5hbmEtdGlwcy8">Google Blog<=
+/a>) =E2=80=93 Four ways to leverage the multimodal model for consistent, p=
+ixel-perfect edits and creative apps.</li>
+<li><strong>Dots.OCR optimized for Apple devices</strong> (<a href=3D"https=
+://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oVT-Q=
+O5W1lQoKJpGYbzX0tEwAj7lE/8/fXHxH2qhvOnh_-V4PMyk6A/aHR0cHM6Ly9odWdnaW5nZmFjZ=
+S5jby9ibG9nL2RvdHMtb2NyLW5l">Hugging Face</a>) =E2=80=93 State-of-the-art O=
+CR model converted to Core ML, running 12x more efficiently on Apple=E2=80=
+=99s Neural Engine.</li>
+</ol>
+<h2><strong>=F0=9F=94=AC Research</strong></h2>
+<ol>
+<li><strong>Yann LeCun on self-supervised learning &amp; world models</stro=
+ng> (<a href=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBx=
+EAAAAAACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/9/PMK0jEuPjLd-4wn93Y-Nww/aHR0=
+cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g_dj15VW1EUnhWMGtyZw">YouTube</a>) =E2=80=
+=93 JEPA framework enables AI to predict future states, moving toward auton=
+omous reasoning.</li>
+<li><strong>AI helps identify Nazi soldier in Holocaust photo</strong> (<a =
+href=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAAC=
+adZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/10/ekHxvT-gRGGzXw6fFfUTqg/aHR0cHM6Ly9=
+3d3cudGhlZ3VhcmRpYW4uY29tL3dvcmxkLzIwMjUvb2N0LzAyL2hpc3Rvcmlhbi11c2VzLWFpLX=
+RvLWhlbHAtaWRlbnRpZnktbmF6aS1pbi1ub3RvcmlvdXMtaG9sb2NhdXN0LWltYWdl">The Gua=
+rdian</a>) =E2=80=93 Historian J=C3=BCrgen Matth=C3=A4us uses AI + human re=
+search to uncover perpetrator in <em>The Last Jew in Vinnitsa</em>.</li>
+</ol>
+<h2><strong>=F0=9F=8C=8D Society</strong></h2>
+<ol>
+<li><strong>Gen Z turns to AI for dating advice</strong> (<a href=3D"https:=
+//ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34oVT-QO=
+5W1lQoKJpGYbzX0tEwAj7lE/11/kRK23MprDqpn-CJU3IOJMA/aHR0cHM6Ly93d3cuYmJjLmNvb=
+S9uZXdzL2FydGljbGVzL2Mwa240ZTM3N2Uybw">BBC</a>) =E2=80=93 Nearly half of Ge=
+n Z Americans use ChatGPT for breakups and relationship analysis, but psych=
+ologists warn of emotional risks.</li>
+<li><strong>Parents use AI for kids=E2=80=99 creativity=E2=80=94with cautio=
+n</strong> (<a href=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDA=
+AAYCuBxEAAAAAACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/12/AxZSqIx_riohwGayOqX=
+DNw/aHR0cHM6Ly93d3cudGhlZ3VhcmRpYW4uY29tL3RlY2hub2xvZ3kvbmctaW50ZXJhY3RpdmU=
+vMjAyNS9vY3QvMDIvYWktY2hpbGRyZW4tcGFyZW50aW5nLWNyZWF0aXZpdHk">The Guardian<=
+/a>) =E2=80=93 AI tools spark imagination but raise concerns about emotiona=
+l attachment and ethical design for children.</li>
+<li><strong>iRobot founder: Stay 10 feet from walking robots</strong> (<a h=
+ref=3D"https://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACa=
+dZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/13/qonFKtK1a1PT5F2g26Cf4g/aHR0cHM6Ly9h=
+cnN0ZWNobmljYS5jb20vYWkvMjAyNS8xMC93aHktaXJvYm90cy1mb3VuZGVyLXdvbnQtZ28td2l=
+0aGluLTEwLWZlZXQtb2YtdG9kYXlzLXdhbGtpbmctcm9ib3RzLw">Ars Technica</a>) =E2=
+=80=93 Rodney Brooks warns current humanoid bots are unsafe due to kinetic =
+energy risks and lack of touch sensitivity.</li>
+</ol>
+<hr />
+<h3><strong>=F0=9F=92=A1 Outtro: The Human-AI Trust Gap</strong></h3>
+<p>From dating advice to parenting, AI is weaving into our most personal de=
+cisions=E2=80=94but today=E2=80=99s stories reveal a tension. While tools l=
+ike ChatGPT offer convenience, experts warn of emotional detachment (BBC) a=
+nd developmental risks for kids (The Guardian). Even in robotics, safety co=
+ncerns (Ars Technica) and ethical dilemmas persist. The question isn=E2=80=
+=99t just <em>can</em> AI help=E2=80=94it=E2=80=99s <em>should</em> it, and=
+ at what cost? As Imogen Heap puts it, maybe AI is the "next stage of evolu=
+tion"=E2=80=94but only if we navigate its pitfalls with care. (<a href=3D"h=
+ttps://ssjro.mjt.lu/lnk/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAAAACadZQBo34o=
+VT-QO5W1lQoKJpGYbzX0tEwAj7lE/14/qImC60K7lWJUR3SdSU3EqA/aHR0cHM6Ly93d3cudGhl=
+Z3VhcmRpYW4uY29tL2N1bHR1cmUvMjAyNS9vY3QvMDIvaW1vZ2VuLWhlYXAtd2VyZS1tYWtpbmc=
+tYS1ob3JyZW5kb3VzLWpvYi1vZi1leGlzdGluZy1tYXliZS1haS1pcy10aGUtbmV4dC1zdGFnZS=
+1vZi1ldm9sdXRpb24">The Guardian</a>)</p>
+<img src=3D"https://ssjro.mjt.lu/oo/BAAAB6BNxD8AAAAAAAAAARA5UDAAAYCuBxEAAAA=
+AACadZQBo34oVT-QO5W1lQoKJpGYbzX0tEwAj7lE/bd175024/e.gif" height=3D"1" width=
+=3D"1" alt=3D"" border=3D"0" style=3D"height:1px;width:1px;border:0;"/>
+=
+
+--=-rYZhXRBzLF8mBwPI+x0J--
